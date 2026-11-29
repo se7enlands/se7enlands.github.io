@@ -82,8 +82,8 @@ Husadalur营地背后的山上有几个不错的拍摄点。傍晚的时候和�
 
 经过一番周折，我在雷克雅未克机场取了事先租好的车。这是一辆四驱的Jeep Renegade，我没打算真的往高地里面开，但是有可能在土路上开一段，所以就租了这俩小车。
 
-我在出城不远吃了晚饭。这里离今晚Vik镇附近的旅馆还有两个多小时的车程。到达旅馆的时候下着瓢泼大雨，已经是晚上十点多，真的有些狼狈，but, tomorrow is another day!
+在出城不远的地方吃过晚饭，这里离今晚Vik镇附近的旅馆还有两个多小时的车程。到达旅馆的时候下着瓢泼大雨，已经是晚上十点多，好不容易把行李搬近房间，真的有些狼狈。But, tomorrow is another day!
 
-![Reykjavík](https://ik.imagekit.io/wavelet/2024-IcelandHighland/tr:n-blogs_w/PXL_20240815_202715041.jpg)
+![Glósteinn Pizzeria, Reykjavík](https://ik.imagekit.io/wavelet/2024-IcelandHighland/tr:n-blogs_w/PXL_20240815_202715041.jpg)
 
 
