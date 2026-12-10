@@ -107,7 +107,6 @@ footer:
 include:
   # - .htaccess
   - "_pages"
-  - "植物"
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -234,8 +233,8 @@ navigation:
     url: /categories/#音乐会
   - title: 旅行
     url: /categories/#旅行
-  - title: 植物
-    url: /categories/#植物
+  - title: 随笔
+    url: /categories/#随笔
 
 # Defaults
 defaults:
