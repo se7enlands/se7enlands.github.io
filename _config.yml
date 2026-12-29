@@ -229,12 +229,8 @@ compress_html:
     envs: development
 
 navigation:
-  - title: 音乐会
-    url: /categories/#音乐会
   - title: 旅行
     url: /categories/#旅行
-  - title: 随笔
-    url: /categories/#随笔
 
 # Defaults
 defaults:
